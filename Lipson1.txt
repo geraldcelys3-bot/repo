@@ -1,0 +1,32 @@
+Voici la transcription fidèle et exacte du texte manuscrit contenu dans vos trois images, réorganisée par page.
+​Transcription de l'image "1000549492.jpg" (Page 1)
+​Examen Alg. Géométrie. stat.
+complète les phrases suivantes (40pts)
+​a. on appelle - - - - - - - du première de gré - - - - - - - - a une - - - - - - une égalité conditionnelle entre - - - - - - - - - - - - - - - qui renferment une seule variable.
+​b. on appelle - - - - - - - - - tout nombre dont le - - - par lui - - - - est égal au nombre donné - - - - - - le nombre - - - - - dont le carré est - - - - - .
+​c. Les segments remarquables d'un triangle sont - - - - - - - , - - - - - - - - - - - , - - - - - - - - . Dans un - - - - - - - il y a 3 - - - - - - 3 - - - - - 3 - - - - - - - 3 - - - - - - - .
+​d. on appelle - - - - - - - une somme - - - - de monôme ou - - - - - qui ne sont pas tous - - - - - -
+
+Voici la transcription fidèle et exacte du texte manuscrit contenu dans vos trois images, réorganisée par page.
+## Transcription de l'image "1000549492.jpg" (Page 1)
+**Examen Alg. Géométrie. stat.**
+**complète les phrases suivantes (40pts)**
+ * **a.** on appelle - - - - - - - du première de gré - - - - - - - - a une - - - - - - une égalité conditionnelle entre - - - - - - - - - - - - - - - qui renferment une seule variable.
+ * **b.** on appelle - - - - - - - - - tout nombre dont le - - - par lui - - - - est égal au nombre donné - - - - - - le nombre - - - - - dont le carré est - - - - - .
+ * **c.** Les segments remarquables d'un triangle sont - - - - - - - , - - - - - - - - - - - , - - - - - - - - . Dans un - - - - - - - il y a 3 - - - - - - 3 - - - - - 3 - - - - - - - 3 - - - - - - - .
+ * **d.** on appelle - - - - - - - une somme - - - - de monôme ou - - - - - qui ne sont pas tous - - - - - - - . EX:
+ * **1-** soit V = 3\sqrt{6} - 2\sqrt{24} + 3\sqrt{96}. trouver la réponse (15pt)
+   *    *    *    *  * **2-** Ecrivez plus simplement en mettant en facteur (38pts)
+## Transcription de l'image "1000549490.jpg" (Page 2)
+ *  *  *  *  * **3-** Le nombre \sqrt{108} - 4\sqrt{192} + 3\sqrt{243} sous la forme de a\sqrt{b} est: (15pt)
+   *    *    *    *  * **4-** le développement de (2x - 3y)^2 est: (30pt)
+   *    *    *    *  * **5-** Resous l'inéquation suivantes (32pt)
+   *    *    *  * **6-** En achetant un pantalon qui cout 189 gourdes et 2 maillot Raphaël a dépensé 263 gourdes. Ecris l'équation traduisant cet énoncé (50pt)
+   *    *    *    *  * **7-** En simplifiant l'écriture de l'expression (30pt)
+   * ## Transcription de l'image "1000549491.jpg" (Page 3)
+ * **8-** Le centre de gravité d'un triangle est le pt de rencontre de ses : (20pt)
+   *    *    *    *  * **9-** Le centre du cercle inscrit dans un triange est le pt de rencontre de ses : (38pt)
+   *    *    *    *  * **10-** trouve la valeur de x pour que le triange DEF soit rectangle en F : si DE = 5x + 2 EF = 3x - 1 et DF = 4x + 3
+   *    *    *    *  * **11-** trouve la longueur d'un arc AB mesurant 54^\circ d'un cercle de rayon 4\text{cm}.
+   *    *    *    *  * **12-** Développent à l'aide d'un produit remarquable (18pts) ; (20pts)
+   *    *    *    *    * 
